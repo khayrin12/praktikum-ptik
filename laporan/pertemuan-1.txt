@@ -1,1 +1,8 @@
-Laporan pertemuan 1: belajar instalasi dan konfigurasi Git
+﻿LAPORAN PERTEMUAN 1
+
+Nama  : Khayrin Nisrindi
+NIM   : 2605112072
+Kelas : CE-1F
+
+Kegiatan:
+Belajar instalasi dan konfigurasi Git (git config nama dan email).
