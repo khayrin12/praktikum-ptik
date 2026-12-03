@@ -1,8 +1,1 @@
-﻿LAPORAN PERTEMUAN 2
-
-Nama  : Khayrin Nisrindi
-NIM   : 2605112072
-Kelas : CE-1F
-
-Kegiatan:
-Belajar git init, add, commit, log, dan push ke GitHub.
+﻿Laporan pertemuan 2: belajar commit dan push ke GitHub
