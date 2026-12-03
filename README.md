@@ -1,8 +1,8 @@
 ﻿# Praktikum PTIK
 
-Nama: Khayrin Nisrindi
-NIM: 2605112072
-Kelas: [isi kelas]
+- Nama: Khayrin Nisrindi
+- NIM: 2605112072
+- Kelas: CE-1F
 
 ## Deskripsi
 
