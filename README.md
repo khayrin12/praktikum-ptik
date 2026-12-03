@@ -2,6 +2,7 @@
 
 Nama: Khayrin Nisrindi
 NIM: 2605112072
+Kelas: [isi kelas]
 
 ## Deskripsi
 

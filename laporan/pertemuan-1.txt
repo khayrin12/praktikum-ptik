@@ -1,0 +1,1 @@
+Laporan pertemuan 1: belajar instalasi dan konfigurasi Git
